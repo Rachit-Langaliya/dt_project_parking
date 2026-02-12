@@ -1,0 +1,21 @@
+import React from 'react';
+import { Outlet } from 'react-router-dom';
+import Sidebar from './Sidebar';
+import Topbar from './Topbar';
+import './Layout.css';
+
+const Layout = () => {
+    return (
+        <div className="layout">
+            <Sidebar />
+            <div className="main-wrapper">
+                <Topbar />
+                <main className="content-area">
+                    <Outlet />
+                </main>
+            </div>
+        </div>
+    );
+};
+
+export default Layout;

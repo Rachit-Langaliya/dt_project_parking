@@ -1,0 +1,78 @@
+.settings-grid {
+    display: grid;
+    grid-template-cols: 1fr;
+    gap: 2rem;
+    max-width: 800px;
+}
+
+.settings-card {
+    padding: 2rem;
+}
+
+.settings-card h3 {
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.description {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+}
+
+.toggles-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.toggle-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.toggle-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.toggle-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.toggle-label {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.toggle-desc {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.toggle-btn .on {
+    color: var(--success);
+}
+
+.toggle-btn .off {
+    color: var(--text-muted);
+}
+
+.danger-zone {
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.danger-zone h3 {
+    color: var(--occupied);
+}
